@@ -1,0 +1,267 @@
+2025-07-31 12:34:13,624 - INFO - Starting the Bookstore application
+2025-07-31 12:34:13,891 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-31 12:34:13,892 - INFO - [33mPress CTRL+C to quit[0m
+2025-07-31 12:34:13,897 - INFO -  * Restarting with stat
+2025-07-31 12:34:15,217 - INFO - Starting the Bookstore application
+2025-07-31 12:34:15,289 - WARNING -  * Debugger is active!
+2025-07-31 12:34:15,302 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:34:46,439 - INFO - Starting the Bookstore application
+2025-07-31 12:34:46,513 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-07-31 12:34:46,513 - INFO - [33mPress CTRL+C to quit[0m
+2025-07-31 12:34:46,517 - INFO -  * Restarting with stat
+2025-07-31 12:34:47,456 - INFO - Starting the Bookstore application
+2025-07-31 12:34:47,501 - WARNING -  * Debugger is active!
+2025-07-31 12:34:47,506 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:39:06,918 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 12:39:07,432 - INFO -  * Restarting with stat
+2025-07-31 12:39:10,396 - INFO - Starting the Bookstore application
+2025-07-31 12:39:10,527 - WARNING -  * Debugger is active!
+2025-07-31 12:39:10,538 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:40:13,557 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 12:40:13,718 - INFO -  * Restarting with stat
+2025-07-31 12:40:15,269 - INFO - Starting the Bookstore application
+2025-07-31 12:40:15,344 - WARNING -  * Debugger is active!
+2025-07-31 12:40:15,350 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:40:41,012 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 12:40:41,175 - INFO -  * Restarting with stat
+2025-07-31 12:40:42,903 - INFO - Starting the Bookstore application
+2025-07-31 12:40:42,977 - WARNING -  * Debugger is active!
+2025-07-31 12:40:42,985 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:41:05,312 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 12:41:05,552 - INFO -  * Restarting with stat
+2025-07-31 12:41:06,558 - INFO - Starting the Bookstore application
+2025-07-31 12:41:06,606 - WARNING -  * Debugger is active!
+2025-07-31 12:41:06,611 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:41:11,963 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 12:41:12,138 - INFO -  * Restarting with stat
+2025-07-31 12:41:13,204 - INFO - Starting the Bookstore application
+2025-07-31 12:41:13,254 - WARNING -  * Debugger is active!
+2025-07-31 12:41:13,259 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:41:45,497 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:41:45,699 - INFO -  * Restarting with stat
+2025-07-31 12:41:47,036 - INFO - Starting the Bookstore application
+2025-07-31 12:41:47,112 - WARNING -  * Debugger is active!
+2025-07-31 12:41:47,118 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:41:54,676 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:41:54,824 - INFO -  * Restarting with stat
+2025-07-31 12:41:55,800 - INFO - Starting the Bookstore application
+2025-07-31 12:41:55,846 - WARNING -  * Debugger is active!
+2025-07-31 12:41:55,850 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:42:03,441 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:42:03,592 - INFO -  * Restarting with stat
+2025-07-31 12:42:04,542 - INFO - Starting the Bookstore application
+2025-07-31 12:42:04,590 - WARNING -  * Debugger is active!
+2025-07-31 12:42:04,594 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:42:19,678 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:42:19,826 - INFO -  * Restarting with stat
+2025-07-31 12:42:20,825 - INFO - Starting the Bookstore application
+2025-07-31 12:42:20,874 - WARNING -  * Debugger is active!
+2025-07-31 12:42:20,878 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:43:02,677 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:43:02,838 - INFO -  * Restarting with stat
+2025-07-31 12:43:04,533 - INFO - Starting the Bookstore application
+2025-07-31 12:43:04,607 - WARNING -  * Debugger is active!
+2025-07-31 12:43:04,612 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:43:13,251 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:43:13,398 - INFO -  * Restarting with stat
+2025-07-31 12:43:14,321 - INFO - Starting the Bookstore application
+2025-07-31 12:43:14,369 - WARNING -  * Debugger is active!
+2025-07-31 12:43:14,373 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:43:43,507 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:43:43,817 - INFO -  * Restarting with stat
+2025-07-31 12:43:45,583 - INFO - Starting the Bookstore application
+2025-07-31 12:43:45,649 - WARNING -  * Debugger is active!
+2025-07-31 12:43:45,655 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:43:48,951 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:43:49,102 - INFO -  * Restarting with stat
+2025-07-31 12:43:50,067 - INFO - Starting the Bookstore application
+2025-07-31 12:43:50,113 - WARNING -  * Debugger is active!
+2025-07-31 12:43:50,117 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:44:06,494 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:44:06,642 - INFO -  * Restarting with stat
+2025-07-31 12:44:07,645 - INFO - Starting the Bookstore application
+2025-07-31 12:44:07,691 - WARNING -  * Debugger is active!
+2025-07-31 12:44:07,695 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:44:09,880 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:44:10,030 - INFO -  * Restarting with stat
+2025-07-31 12:44:11,038 - INFO - Starting the Bookstore application
+2025-07-31 12:44:11,091 - WARNING -  * Debugger is active!
+2025-07-31 12:44:11,096 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:44:31,609 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:44:31,759 - INFO -  * Restarting with stat
+2025-07-31 12:44:32,795 - INFO - Starting the Bookstore application
+2025-07-31 12:44:32,854 - WARNING -  * Debugger is active!
+2025-07-31 12:44:32,858 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:44:39,437 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:44:39,592 - INFO -  * Restarting with stat
+2025-07-31 12:44:40,565 - INFO - Starting the Bookstore application
+2025-07-31 12:44:40,612 - WARNING -  * Debugger is active!
+2025-07-31 12:44:40,616 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:45:05,842 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 12:45:06,082 - INFO -  * Restarting with stat
+2025-07-31 12:45:07,246 - INFO - Starting the Bookstore application
+2025-07-31 12:45:07,321 - WARNING -  * Debugger is active!
+2025-07-31 12:45:07,327 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 12:48:29,175 - INFO - Returning all available books
+2025-07-31 12:48:29,182 - INFO - Found 2 books
+2025-07-31 12:48:29,182 - DEBUG - Books: ['Oliver Twist', 'Happy Tears']
+2025-07-31 12:48:29,210 - INFO - 127.0.0.1 - - [31/Jul/2025 12:48:29] "GET /api/v1/book/all_books HTTP/1.1" 200 -
+2025-07-31 13:21:33,005 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\__init__.py', reloading
+2025-07-31 13:21:34,983 - INFO -  * Restarting with stat
+2025-07-31 13:21:37,833 - INFO - Starting the Bookstore application
+2025-07-31 13:21:37,953 - WARNING -  * Debugger is active!
+2025-07-31 13:21:37,967 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:22:31,509 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\__init__.py', reloading
+2025-07-31 13:22:33,311 - INFO -  * Restarting with stat
+2025-07-31 13:22:35,838 - INFO - Starting the Bookstore application
+2025-07-31 13:22:35,954 - WARNING -  * Debugger is active!
+2025-07-31 13:22:35,978 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:23:50,459 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 13:23:51,255 - INFO -  * Restarting with stat
+2025-07-31 13:23:54,143 - INFO - Starting the Bookstore application
+2025-07-31 13:23:54,250 - WARNING -  * Debugger is active!
+2025-07-31 13:23:54,265 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:24:02,973 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 13:24:03,146 - INFO -  * Restarting with stat
+2025-07-31 13:24:04,748 - INFO - Starting the Bookstore application
+2025-07-31 13:24:04,819 - WARNING -  * Debugger is active!
+2025-07-31 13:24:04,824 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:25:07,207 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 13:25:07,711 - INFO -  * Restarting with stat
+2025-07-31 13:25:09,954 - INFO - Starting the Bookstore application
+2025-07-31 13:25:10,063 - WARNING -  * Debugger is active!
+2025-07-31 13:25:10,080 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:25:23,658 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 13:25:26,142 - INFO -  * Restarting with stat
+2025-07-31 13:25:28,914 - INFO - Starting the Bookstore application
+2025-07-31 13:25:29,119 - WARNING -  * Debugger is active!
+2025-07-31 13:25:29,139 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:25:33,522 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\user.py', reloading
+2025-07-31 13:25:33,691 - INFO -  * Restarting with stat
+2025-07-31 13:25:35,521 - INFO - Starting the Bookstore application
+2025-07-31 13:25:35,600 - WARNING -  * Debugger is active!
+2025-07-31 13:25:35,611 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:25:48,916 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:25:49,144 - INFO -  * Restarting with stat
+2025-07-31 13:25:52,109 - INFO - Starting the Bookstore application
+2025-07-31 13:25:52,310 - WARNING -  * Debugger is active!
+2025-07-31 13:25:52,322 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:26:15,219 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:26:15,453 - INFO -  * Restarting with stat
+2025-07-31 13:26:17,517 - INFO - Starting the Bookstore application
+2025-07-31 13:26:17,630 - WARNING -  * Debugger is active!
+2025-07-31 13:26:17,636 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:26:20,998 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:26:21,165 - INFO -  * Restarting with stat
+2025-07-31 13:26:22,600 - INFO - Starting the Bookstore application
+2025-07-31 13:26:22,659 - WARNING -  * Debugger is active!
+2025-07-31 13:26:22,665 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:27:12,085 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:27:13,892 - INFO -  * Restarting with stat
+2025-07-31 13:27:16,985 - INFO - Starting the Bookstore application
+2025-07-31 13:27:17,114 - WARNING -  * Debugger is active!
+2025-07-31 13:27:17,126 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:27:32,382 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:27:32,734 - INFO -  * Restarting with stat
+2025-07-31 13:27:34,888 - INFO - Starting the Bookstore application
+2025-07-31 13:27:34,974 - WARNING -  * Debugger is active!
+2025-07-31 13:27:34,980 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:27:45,995 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:27:46,180 - INFO -  * Restarting with stat
+2025-07-31 13:27:48,850 - INFO - Starting the Bookstore application
+2025-07-31 13:27:49,050 - WARNING -  * Debugger is active!
+2025-07-31 13:27:49,060 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:28:04,695 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:28:04,870 - INFO -  * Restarting with stat
+2025-07-31 13:28:06,467 - INFO - Starting the Bookstore application
+2025-07-31 13:28:06,529 - WARNING -  * Debugger is active!
+2025-07-31 13:28:06,535 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:28:09,069 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:28:09,605 - INFO -  * Restarting with stat
+2025-07-31 13:28:12,349 - INFO - Starting the Bookstore application
+2025-07-31 13:28:12,465 - WARNING -  * Debugger is active!
+2025-07-31 13:28:12,473 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:30:00,927 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:30:01,741 - INFO -  * Restarting with stat
+2025-07-31 13:30:04,976 - INFO - Starting the Bookstore application
+2025-07-31 13:30:05,166 - WARNING -  * Debugger is active!
+2025-07-31 13:30:05,187 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:30:10,301 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:30:10,497 - INFO -  * Restarting with stat
+2025-07-31 13:30:12,124 - INFO - Starting the Bookstore application
+2025-07-31 13:30:12,198 - WARNING -  * Debugger is active!
+2025-07-31 13:30:12,205 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:30:56,296 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:30:57,015 - INFO -  * Restarting with stat
+2025-07-31 13:31:01,364 - INFO - Starting the Bookstore application
+2025-07-31 13:31:01,517 - WARNING -  * Debugger is active!
+2025-07-31 13:31:01,540 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:31:38,888 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:31:39,498 - INFO -  * Restarting with stat
+2025-07-31 13:31:42,147 - INFO - Starting the Bookstore application
+2025-07-31 13:31:42,285 - WARNING -  * Debugger is active!
+2025-07-31 13:31:42,302 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:32:04,129 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:32:04,312 - INFO -  * Restarting with stat
+2025-07-31 13:32:06,300 - INFO - Starting the Bookstore application
+2025-07-31 13:32:06,499 - WARNING -  * Debugger is active!
+2025-07-31 13:32:06,508 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:32:38,235 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:32:38,885 - INFO -  * Restarting with stat
+2025-07-31 13:32:41,908 - INFO - Starting the Bookstore application
+2025-07-31 13:32:42,061 - WARNING -  * Debugger is active!
+2025-07-31 13:32:42,079 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:33:32,649 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:33:33,008 - INFO -  * Restarting with stat
+2025-07-31 13:33:35,045 - INFO - Starting the Bookstore application
+2025-07-31 13:33:35,155 - WARNING -  * Debugger is active!
+2025-07-31 13:33:35,171 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:33:43,480 - INFO - Returning all available books
+2025-07-31 13:33:43,485 - INFO - Found 2 books
+2025-07-31 13:33:43,488 - DEBUG - Books: ['Oliver Twist', 'Happy Tears']
+2025-07-31 13:33:43,564 - INFO - 127.0.0.1 - - [31/Jul/2025 13:33:43] "[35m[1mGET /api/v1/book/all_books HTTP/1.1[0m" 500 -
+2025-07-31 13:34:10,597 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:34:12,516 - INFO -  * Restarting with stat
+2025-07-31 13:34:15,194 - INFO - Starting the Bookstore application
+2025-07-31 13:34:15,301 - WARNING -  * Debugger is active!
+2025-07-31 13:34:15,309 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:34:20,703 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:34:21,025 - INFO -  * Restarting with stat
+2025-07-31 13:34:24,148 - INFO - Starting the Bookstore application
+2025-07-31 13:34:26,489 - WARNING -  * Debugger is active!
+2025-07-31 13:34:26,529 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:34:29,905 - INFO - Returning all available books
+2025-07-31 13:34:29,911 - INFO - Found 2 books
+2025-07-31 13:34:29,988 - INFO - 127.0.0.1 - - [31/Jul/2025 13:34:29] "[35m[1mGET /api/v1/book/all_books HTTP/1.1[0m" 500 -
+2025-07-31 13:34:33,031 - INFO - Returning all available books
+2025-07-31 13:34:33,056 - INFO - Found 2 books
+2025-07-31 13:34:33,337 - INFO - 127.0.0.1 - - [31/Jul/2025 13:34:33] "[35m[1mGET /api/v1/book/all_books HTTP/1.1[0m" 500 -
+2025-07-31 13:35:19,338 - INFO - Returning all available books
+2025-07-31 13:35:19,341 - INFO - Found 2 books
+2025-07-31 13:35:19,401 - INFO - 127.0.0.1 - - [31/Jul/2025 13:35:19] "[35m[1mGET /api/v1/book/all_books HTTP/1.1[0m" 500 -
+2025-07-31 13:36:37,614 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\__init__.py', reloading
+2025-07-31 13:36:40,419 - INFO -  * Restarting with stat
+2025-07-31 13:36:44,115 - INFO - Starting the Bookstore application
+2025-07-31 13:36:44,326 - WARNING -  * Debugger is active!
+2025-07-31 13:36:44,364 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:36:46,218 - INFO - Returning all available books
+2025-07-31 13:36:46,224 - INFO - Found 2 books
+2025-07-31 13:36:46,309 - INFO - 127.0.0.1 - - [31/Jul/2025 13:36:46] "[35m[1mGET /api/v1/book/all_books HTTP/1.1[0m" 500 -
+2025-07-31 13:39:03,044 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:39:14,869 - INFO -  * Restarting with stat
+2025-07-31 13:39:18,604 - INFO - Starting the Bookstore application
+2025-07-31 13:39:18,778 - WARNING -  * Debugger is active!
+2025-07-31 13:39:18,795 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:39:18,887 - INFO - Returning all available books
+2025-07-31 13:39:18,892 - INFO - Found 2 books
+2025-07-31 13:39:19,014 - INFO - 127.0.0.1 - - [31/Jul/2025 13:39:19] "[35m[1mGET /api/v1/book/all_books HTTP/1.1[0m" 500 -
+2025-07-31 13:39:36,758 - INFO -  * Detected change in 'c:\\Users\\FINBARR\\Documents\\Book_store_flask\\app\\controller\\books.py', reloading
+2025-07-31 13:39:38,406 - INFO -  * Restarting with stat
+2025-07-31 13:39:40,859 - INFO - Starting the Bookstore application
+2025-07-31 13:39:41,243 - WARNING -  * Debugger is active!
+2025-07-31 13:39:41,272 - INFO -  * Debugger PIN: 978-204-420
+2025-07-31 13:39:49,084 - INFO - Returning all available books
+2025-07-31 13:39:49,093 - INFO - Found 2 books
+2025-07-31 13:39:49,109 - INFO - 127.0.0.1 - - [31/Jul/2025 13:39:49] "GET /api/v1/book/all_books HTTP/1.1" 200 -
