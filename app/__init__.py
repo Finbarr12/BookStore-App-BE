@@ -7,10 +7,12 @@ import logging
 import os
 import sentry_sdk
 from sentry_sdk.integrations.flask import FlaskIntegration
+from flask_cors import CORS
 
 
 def create_app():
     app = Flask(__name__)
+    CORS(app)
 
     sentry_sdk.init(
         dsn="https://aa62043587b61411ac83d7811c9e0b31@o4509763060170752.ingest.us.sentry.io/4509763085795328",
